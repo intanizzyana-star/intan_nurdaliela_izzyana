@@ -1,1 +1,3 @@
-# intan_nurdaliela_izzyana
+INTAN NURDALIELA IZZYANA BINTI ROZI <br>
+188DIT24F1078<br>
+DIT6C<br>
